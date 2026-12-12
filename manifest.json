@@ -1,7 +1,7 @@
 {
   "name": "UnoGram",
   "short_name": "UnoGram",
-  "start_url": "/",
+  "start_url": "https://unogram-2.onrender.com",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0055ff",
